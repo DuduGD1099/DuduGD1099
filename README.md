@@ -15,4 +15,4 @@ Depends. I started charting in 2022, when the Week 6 of Friday Night Funkin' jus
 ## 🔗 Links
 [![x](https://img.shields.io/badge/my%20X-black?style=for-the-badge&logo=x)](https://twitter.com/dudugd20)
 [![youtube](https://img.shields.io/badge/my%20youtube-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dudugd20)
-[![discord](https://img.shields.io/badge/my%20youtube-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@dudugd20)
+[![discord](https://img.shields.io/badge/my%20discord-dudugd20-blue?style=for-the-badge&logo=discord&logoColor=white&labelColor=blue&color=gray)
